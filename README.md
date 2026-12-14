@@ -16,15 +16,15 @@
 
 #### **I code for fun.**
 
-🀄️ **[majsoul-analyser](https://github.com/HomeArchbishop/majsoul-analyser)** - (wip) To build the best & most flexible integrated processer for Japanese mahjong（立直麻将）.
+**[majsoul-analyser](https://github.com/HomeArchbishop/majsoul-analyser)** - (wip) To build the best & most flexible integrated processer for Japanese mahjong（立直麻将）.
 
-🎮 **[aurorax](https://github.com/HomeArchbishop/aurorax)** - Middleware Pattern Lightweight Onebot 11 Programming Framework for Node.js
+**[aurorax](https://github.com/HomeArchbishop/aurorax)** - Middleware Pattern Lightweight Onebot 11 Programming Framework for Node.js
 
-🍎 **[win-dance](https://github.com/HomeArchbishop/win-dance)** - A compiler that allows windows to compose videos. [Bad Apple!]
+**[win-dance](https://github.com/HomeArchbishop/win-dance)** - A compiler that allows windows to compose videos. [Bad Apple!]
 
-🎬 **[Kaption](https://github.com/HomeArchbishop/kaption)** - A tool to generate captions for videos.
+**[Kaption](https://github.com/HomeArchbishop/kaption)** - A tool to generate captions for videos.
 
-✈️ **[downgram](https://github.com/HomeArchbishop/downgram)** - A telegram media downloader.
+**[downgram](https://github.com/HomeArchbishop/downgram)** - A telegram media downloader.
 
 ---
 
